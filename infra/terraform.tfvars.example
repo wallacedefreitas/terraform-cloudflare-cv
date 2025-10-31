@@ -1,0 +1,5 @@
+cloudflare_api_token    = "aabbccddeeffgghhiijjkkllmmnnooppqqrrsstt"
+cloudflare_zone_id      = "aabbccddeeffgghhiijjkkllmmnnoopp"
+cloudflare_account_id   = "aabbccddeeffgghhiijjkkllmmnnoopp"
+pages_custom_domain     = "meuprojeto.meusite.com"
+pages_project_name      = "meuprojeto"

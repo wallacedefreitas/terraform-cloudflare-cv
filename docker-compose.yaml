@@ -1,0 +1,9 @@
+services:
+  terraform:
+    image: hashicorp/terraform:1.13.4
+    container_name: terraform-cli
+    volumes:
+      - ./infra/:/workspace
+    working_dir: /workspace/
+    tty: true
+    entrypoint: ["/bin/sh"]

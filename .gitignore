@@ -1,0 +1,30 @@
+# Arquivos de estado do Terraform
+.tfstate
+.tfstate.*
+crash.log
+
+# Planos de execução
+*.tfplan
+
+# Diretório de cache do Terraform
+.terraform/
+.terraform.lock.hcl
+
+# Arquivos de variáveis sensíveis
+*.tfvars
+*.tfvars.json
+
+# Arquivos de backup do editor
+*~
+*.swp
+
+# Arquivos de log
+*.log
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
+
+# Arquivos de configuração de IDEs
+.vscode/
+.idea/
